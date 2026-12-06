@@ -13,6 +13,10 @@
 - 規範與評分規準：`assignment.html`（5 個必要指標，2026-10-01 上課前繳交）
 - 表單：`forms/`（Google 表單 Apps Script、Microsoft Forms 匯入檔）
 
+## 延伸閱讀
+
+- [AI 時代的團隊協作與新人培育](extended-reading/ai_team_and_juniors.md)（2026-12-06）：新人職位變化的證據、台美數據對照、重建學徒制的做法，以及設計團隊與 AI 協作的研究。
+
 ## 視覺與圖表規範
 
 - 色彩與字體：[mono-color](https://github.com/hitaiwan0705/mono-color-skill) CIS（Charcoal＋Signal Red 二油墨，Neutral White 紙面）。中文全部使用思源黑體 Noto Sans CJK。
